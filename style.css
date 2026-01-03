@@ -1,0 +1,1020 @@
+* {
+    /* outline: solid 0.5px #00E4C7; */
+}
+
+body {
+    background-color: #070617;
+    margin: 0;
+    font-family: sans-serif;
+
+}
+
+header {
+    height: 60px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 5px;
+    margin: 5px;
+}
+
+header h2 {
+    color: transparent;
+    font-size: 27px;
+    margin-left: -100px;
+    letter-spacing: 1px;
+    background-clip: text;
+    background-image: linear-gradient(to right, var(--start), var(--end));
+    animation: demo 5s linear infinite;
+}
+
+@property --start {
+    syntax: "<color>";
+    initial-value: #FF2EC4;
+    inherits: false;
+}
+
+@property --end {
+    syntax: "<color>";
+    initial-value: #00E4C7;
+    inherits: false;
+}
+
+@keyframes demo {
+    0% {
+        --start: #FF2EC4;
+        --end: #00E4C7;
+    }
+
+    50% {
+        --start: #B056FF;
+        --end: #F5C542;
+    }
+
+    100% {
+        --start: #FF2EC4;
+        --end: #00E4C7;
+    }
+}
+
+header a {
+    text-decoration: none;
+    font-size: 17px;
+    position: relative;
+    letter-spacing: 1px;
+    margin: 12px;
+    color: transparent;
+    background-clip: text;
+    background-image: linear-gradient(to right, var(--start), var(--end));
+    animation: demo 10s linear infinite;
+}
+
+
+
+header a::before {
+    position: absolute;
+    height: 2px;
+    top: 30px;
+    content: "";
+    width: 0%;
+    background-image: linear-gradient(to right, var(--start), var(--end));
+    animation: demo 10s linear infinite;
+    transition: 00.3s;
+}
+
+header a:hover::before {
+    width: 100%;
+}
+
+header nav {
+    margin-right: -100px;
+}
+
+.one {
+    display: flex;
+    justify-content: start;
+    align-items: flex-start;
+    position: relative;
+    padding: 20px;
+    height: 630px;
+    overflow: hidden;
+    flex-direction: column;
+
+}
+
+.one section {
+    margin-left: 150px;
+    margin-top: 80px;
+}
+
+.one h1 {
+    font-size: 50px;
+    width: 600px;
+    font-weight: bolder;
+    color: transparent;
+    background-clip: text;
+    background-image: linear-gradient(to right, var(--start), var(--end));
+    animation: demo 5s linear infinite;
+    line-height: 75px;
+}
+
+@property --start {
+    syntax: "<color>";
+    initial-value: #FF2EC4;
+    inherits: false;
+}
+
+@property --end {
+    syntax: "<color>";
+    initial-value: #00E4C7;
+    inherits: false;
+}
+
+@keyframes demo {
+    0% {
+        --start: #FF2EC4;
+        --end: #00E4C7;
+    }
+
+    50% {
+        --start: #B056FF;
+        --end: #F5C542;
+    }
+
+    100% {
+        --start: #FF2EC4;
+        --end: #00E4C7;
+    }
+}
+
+.one p {
+    width: 650px;
+    margin-top: -10px;
+    line-height: 30px;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.688);
+}
+
+.one button {
+    padding: 15px;
+    border-radius: 25px;
+    width: 200px;
+    margin: 10px;
+    margin-top: 10px;
+    border: transparent;
+    position: relative;
+    z-index: 1;
+    background-origin: border-box;
+    font-size: 16px;
+    color: black;
+    font-weight: bold;
+    background-clip: padding-box, border-box;
+    background-image: linear-gradient(to right, var(--start), var(--end));
+    animation: demo 5s linear infinite;
+    transition: 00.3s;
+}
+
+@property --start {
+    syntax: "<color>";
+    initial-value: #FF2EC4;
+    inherits: false;
+}
+
+@property --end {
+    syntax: "<color>";
+    initial-value: #00E4C7;
+    inherits: false;
+}
+
+@keyframes demo {
+    0% {
+        --start: #FF2EC4;
+        --end: #00E4C7;
+    }
+
+    50% {
+        --start: #B056FF;
+        --end: #F5C542;
+    }
+
+    100% {
+        --start: #FF2EC4;
+        --end: #00E4C7;
+    }
+}
+
+.one button:hover {
+
+    transform: translateY(-5px);
+}
+
+.one button:active {
+    transform: scale(0.95);
+}
+
+
+.two {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    height: 500px;
+    gap: 10px;
+    margin-top: 0px;
+}
+
+.two div:hover {
+    transform: translateY(-5px);
+}
+
+.two h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: -50px;
+    color: transparent;
+    background-clip: text;
+    background-image: linear-gradient(135deg, #9932CC, #A44CFF, #D8B2FF);
+}
+
+
+.krug {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: -5px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    color: white;
+    height: 45px;
+    text-align: center;
+    font-size: 30px;
+    width: 45px;
+    border-radius: 50%;
+    background-image: linear-gradient(135deg, #9932CC, #A44CFF, #D8B2FF);
+
+}
+
+
+
+.two div {
+    padding: 30px;
+    margin: 10px;
+    height: 200px;
+    border-top: transparent 2.5px solid;
+    background-clip: padding-box, border-box;
+    transition: 00.3s;
+    background-origin: border-box;
+    background-image:
+        linear-gradient(#0D1120, #0D1120),
+        linear-gradient(135deg, #9932CC, #A44CFF, #D8B2FF);
+
+    width: 300px;
+    border-radius: 15px;
+}
+
+.two h3 {
+    font-size: 25px;
+    color: white;
+}
+
+.two p {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.688);
+    line-height: 25px;
+    width: 100%;
+}
+
+.three {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    background-color: #0D1120, #0D1120;
+    flex-direction: column;
+    margin: 10px;
+    height: 700px;
+
+}
+
+.three h1 {
+    color: transparent;
+    background-clip: text;
+    text-align: center;
+    width: 100%;
+    margin-bottom: 50px;
+    font-size: 40px;
+    background-image: linear-gradient(135deg, #9932CC, #A44CFF, #D8B2FF);
+}
+
+.three p {
+    color: rgba(255, 255, 255, 0.688);
+}
+
+.three h4 {
+    color: white;
+}
+
+.user {
+    display: flex;
+    align-items: center;
+    margin: 20px;
+    margin-top: -10px;
+    height: 80px;
+    gap: 10px;
+    margin-left: 25px;
+    padding: 10px;
+
+}
+
+.krugcha {
+    height: 55px;
+    width: 55px;
+    margin-top: -20px;
+    border-radius: 50%;
+    background-image: linear-gradient(135deg, #9932CC, #A44CFF, #D8B2FF);
+}
+
+.gap {
+    margin-left: 10px;
+}
+
+.gap h5 {
+
+    position: relative;
+    top: -13px;
+    color: rgba(255, 255, 255, 0.688);
+
+
+}
+
+.three span {
+    height: 180px;
+    width: 800px;
+    border: transparent 2px solid;
+    margin: 10px;
+    background-clip: padding-box, border-box;
+    background-origin: border-box;
+    background-image: linear-gradient(#0D1120, #0D1120),
+        linear-gradient(135deg, #9932CC, #A44CFF, #D8B2FF);
+}
+
+.three span p {
+    margin-left: 25px;
+    margin-top: 25px;
+    font-size: 15px;
+    line-height: 25px;
+}
+
+footer h1 {
+    font-size: 40px;
+    text-align: center;
+    color: transparent;
+    background-clip: text;
+
+    background-image: linear-gradient(135deg, #9932CC, #A44CFF, #D8B2FF);
+    width: 100%;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 720px;
+    flex-direction: column;
+}
+
+footer h5 {
+    margin: 7px;
+    color: rgba(255, 255, 255, 0.688);
+}
+
+footer div {
+    margin: 15px;
+}
+
+input {
+    width: 600px;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+    outline: rgb(59, 59, 59) solid 0.5px;
+    background-image: linear-gradient(#0D1120, #0D1120);
+}
+
+textarea {
+    background-image: linear-gradient(#0D1120, #0D1120);
+    border: none;
+    outline: 0.5px solid rgb(59, 59, 59);
+    border-radius: 10px;
+    color: white;
+    padding: 20px;
+    font-size: 16px;
+}
+
+footer button {
+    width: 630px;
+    font-size: 16px;
+    padding: 20px;
+    transition: 00.3s;
+    border-radius: 10px;
+    color: black;
+    font-weight: bolder;
+    margin: 15px;
+    border: transparent;
+    background-clip: padding-box, border-box;
+    font-size: 18px;
+    background-origin: border-box;
+    background-image: linear-gradient(to right, var(--start), var(--end));
+    animation: demo 10s linear infinite;
+    transition: 00.3s;
+    outline: none;
+
+}
+
+@property --start {
+    syntax: "<color>";
+    initial-value: #FF2EC4;
+    inherits: false;
+}
+
+@property --end {
+    syntax: "<color>";
+    initial-value: #00E4C7;
+    inherits: false;
+}
+
+@keyframes demo {
+    0% {
+        --start: #FF2EC4;
+        --end: #00E4C7;
+    }
+
+    50% {
+        --start: #B056FF;
+        --end: #F5C542;
+    }
+
+    100% {
+        --start: #FF2EC4;
+        --end: #00E4C7;
+    }
+}
+
+footer input:active {
+    outline: 1px darkmagenta solid;
+
+}
+
+footer input:focus {
+    outline: 1px darkmagenta solid;
+}
+
+footer textarea:active {
+    outline: 1px darkmagenta solid;
+
+}
+
+footer textarea:focus {
+    outline: 1px darkmagenta solid;
+}
+
+footer button:hover {
+    transform: translateY(-5px);
+}
+
+footer button:active {
+    transform: scale(0.95);
+}
+
+article {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 200px;
+}
+
+article div {
+    margin-top: 50px;
+}
+
+article a {
+    color: rgba(255, 255, 255, 0.688);
+    margin: 15px;
+    font-size: 15px;
+    transition: 00.3s;
+    text-decoration: none;
+}
+
+article a:hover {
+    color: white;
+}
+
+.circle {
+    display: inline-block;
+    justify-content: center;
+    gap: 15px;
+    text-align: center;
+    margin: 10px;
+    align-items: center;
+    height: 40px;
+    transition: 00.3s;
+    width: 40px;
+    background-image: linear-gradient(135deg, #9932CC, #A44CFF, #D8B2FF);
+    border-radius: 50%;
+
+}
+
+.contcircle {
+    margin-top: 30px;
+}
+
+.circle:hover {
+    transform: translateY(-5px);
+}
+
+.circle a {
+    text-align: center;
+    width: 100%;
+    font-size: 16px;
+    text-decoration: none;
+    color: white;
+
+}
+
+.p {
+    margin: 10px;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.688);
+}
+
+.rrr {
+    height: 300px;
+    width: 300px;
+    position: absolute;
+    left: 130px;
+    top: 500px;
+    border-radius: 50%;
+    z-index: 0;
+    animation: rrr infinite linear 7s;
+    background:
+        conic-gradient(from 180deg,
+            rgba(150, 80, 160, 0.4),
+            rgba(40, 0, 70, 0.6),
+            rgba(20, 0, 40, 0.9),
+            rgba(120, 60, 160, 0.4)),
+        radial-gradient(circle,
+            rgba(140, 100, 160, 0.4),
+            rgba(40, 0, 70, 0.25),
+            rgba(10, 0, 20, 0));
+}
+
+@keyframes rrr {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+
+}
+
+.sss {
+    height: 450px;
+    width: 450px;
+    border-radius: 50%;
+    background-color: #F5C542;
+    position: absolute;
+    top: -100px;
+    background: radial-gradient(circle,
+            #473963,
+            #312546,
+            #1E152E,
+            #06040A);
+    right: -100px;
+}
+
+.kkk {
+    height: 300px;
+    width: 300px;
+    border-radius: 50%;
+    animation: kkk infinite linear 8s;
+    position: absolute;
+    top: 150px;
+    right: 100px;
+    background:
+        conic-gradient(from 180deg,
+            rgba(150, 80, 160, 0.4),
+            rgba(40, 0, 70, 0.6),
+            rgba(20, 0, 40, 0.9),
+            rgba(120, 60, 160, 0.4)),
+        radial-gradient(circle,
+            rgba(140, 100, 160, 0.4),
+            rgba(40, 0, 70, 0.25),
+            rgba(10, 0, 20, 0));
+}
+
+@keyframes kkk {
+    0% {
+        transform: rotate(0eg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@media screen and (max-width: 1024px) {
+
+    .one h1 {
+        font-size: 34px;
+    }
+
+    header h2 {
+        font-size: 28px;
+    }
+
+    .one p {
+        font-size: 17px;
+        position: relative;
+        z-index: 1;
+    }
+
+    .one button {
+        font-size: 16px;
+    }
+
+    .two h1 {
+        font-size: 34px;
+    }
+
+    .krug {
+        height: 30px;
+        width: 30px;
+
+    }
+
+    .two h3 {
+        font-size: 23px;
+    }
+
+    .two p {
+        font-size: 15px;
+    }
+
+    .two div {
+        height: 250px;
+        width: 200px;
+
+    }
+
+    .three {
+        margin-top: 0;
+    }
+
+    .three h1 {
+        font-size: 34px;
+
+    }
+
+    .three h3 {
+        font-size: 23px;
+    }
+
+    .three h4 {
+        font-size: 17px;
+    }
+
+    .three h5 {
+        font-size: 15px;
+    }
+
+    .three p {
+        font-size: 16px;
+    }
+
+    footer h1 {
+        font-size: 34px;
+    }
+
+    footer h5 {
+        font-size: 15px;
+    }
+
+    article a {
+        font-size: 16px;
+    }
+
+    article p {
+        font-size: 16px;
+    }
+
+    footer button {
+        font-size: 16px;
+    }
+
+
+}
+
+@media screen and (max-width: 768px) {
+    .rrr {
+        height: 250px;
+        width: 250px;
+        position: relative;
+        top: -60px;
+        left: -15px;
+    }
+
+    .one h1 {
+        position: relative;
+        z-index: 1;
+    }
+
+    .one button {
+        position: relative;
+        z-index: 2;
+    }
+
+    .one {
+        display: flex;
+        align-items: center;
+        margin-left: -150px;
+    }
+
+    .two {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 700px;
+    }
+
+
+.two h1 {
+    font-size: 32px;
+}
+
+.two h3 {
+    font-size: 17px;
+}
+
+.two p {
+    font-size: 14px;
+}
+
+.two div {
+    height: 150px;
+    width: 270px;
+}
+
+.krug {
+    height: 20px;
+    width: 20px;
+    margin-top: -20px;
+}
+
+.three {
+    margin-top: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+
+}
+
+.three h1 {
+    font-size: 32px;
+    margin-top: -80px;
+
+}
+
+.three h3 {
+    font-size: 20px;
+}
+
+.three h4 {
+    font-size: 17px;
+}
+
+.three h5 {
+    font-size: 15px;
+}
+
+.three p {
+    font-size: 14px;
+}
+
+.three span {
+    width: 600px;
+    margin: 10px;
+
+}
+
+footer h1 {
+    font-size: 32px;
+}
+
+footer h5 {
+    font-size: 15px;
+}
+
+article a {
+    font-size: 14px;
+}
+
+article p {
+    font-size: 14px;
+}
+
+footer button {
+    font-size: 14px;
+}
+
+.three {
+    margin: 0;
+}
+}
+
+@media screen and (max-width: 426px) {
+    header h2 {
+        font-size: 15px;
+        margin-left: 3px;
+    }
+
+    header a {
+        font-size: 9px;
+        margin: 3px;
+
+    }
+
+    .one section {
+
+        margin-left: 150px;
+    }
+
+    .one button {
+        padding: 5px;
+        font-size: 13px;
+        width: 150px;
+        margin-top: 10px;
+    }
+
+    .one {
+        height: 450px;
+    }
+
+    .rrr {
+        height: 150px;
+        position: relative;
+        top: -35px;
+        left: 12px;
+        width: 150px;
+    }
+
+    .kkk {
+        height: 150px;
+        width: 150px;
+        position: absolute;
+        right: 20px;
+        top: 50px;
+    }
+
+    .sss {
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+    }
+
+    .one h1 {
+        font-size: 25px;
+        width: 60%;
+        line-height: 35px;
+    }
+
+    .one p {
+        width: 70%;
+        line-height: 20px;
+        font-size: 14px;
+        margin-top: 10px;
+    }
+
+    .two div {
+
+        height: 160px;
+        margin-bottom: -10px;
+    }
+
+    .two h1 {
+        margin-top: -10px;
+        font-size: 20px;
+    }
+
+    .two h3 {
+        font-size: 19px;
+    }
+
+    .two {
+        height: 900px;
+    }
+
+    header nav {
+        margin-right: 3px;
+    }
+
+    .krug {
+        height: 10px;
+        font-size: 18px;
+        width: 10px;
+    }
+
+    .three h1 {
+        font-size: 20px;
+        margin-top: 10px;
+    }
+
+    .three p i {
+        font-size: 14px;
+      padding-left: 10px;
+      position: relative;
+      left: -8px;
+    }
+
+    .three span {
+        width: 330px;
+        height: 220px;
+
+    }
+
+    .three h4 {
+        font-size: 17px;
+    }
+
+    footer {
+        height: 600px;
+    }
+
+    footer div {
+        width: 330px;
+    }
+
+    footer h1 {
+        font-size: 20px;
+    }
+
+    footer h5 {
+        font-size: 13px;
+    }
+
+    footer p {
+        font-size: 14px;
+    }
+
+    footer input {
+        width: 290px;
+    }
+
+    footer button {
+        padding: 5px;
+    }
+
+    textarea {
+        width: 290px;
+    }
+
+    footer button {
+        width: 320px;
+    }
+
+    .krugcha {
+        height: 30px;
+        width: 30px;
+    }
+
+    article a {
+        font-size: 8.5px;
+        margin: 6px;
+
+    }
+
+    .circle {
+        height: 25px;
+        width: 25px;
+    }
+
+    .circle a {
+        font-size: 10px;
+    }
+
+    article p {
+        font-size: 12px;
+    }
+
+    article {
+        margin-top: 0;
+    }
+
+}
